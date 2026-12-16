@@ -1,0 +1,217 @@
+{
+  "0": {
+    "name": "Give way",
+    "type": "Priority",
+    "meaning": "Slow down and let traffic on the main road go first."
+  },
+  "1": {
+    "name": "No entry",
+    "type": "Prohibitory",
+    "meaning": "Vehicles are not allowed to enter this road."
+  },
+  "2": {
+    "name": "One-way traffic",
+    "type": "Mandatory",
+    "meaning": "Traffic moves in one direction only, as the arrow shows. Do not drive against it. (This sign has two versions with different arrows: class 2 and class 3.)"
+  },
+  "3": {
+    "name": "One-way traffic",
+    "type": "Mandatory",
+    "meaning": "Traffic moves in one direction only, as the arrow shows. Do not drive against it. (This sign has two versions with different arrows: class 2 and class 3.)"
+  },
+  "4": {
+    "name": "No vehicles in both directions",
+    "type": "Prohibitory",
+    "meaning": "No vehicle may use this road in either direction."
+  },
+  "10": {
+    "name": "No entry for motor vehicles",
+    "type": "Prohibitory",
+    "meaning": "Motor vehicles are not allowed to enter this road."
+  },
+  "11": {
+    "name": "Height limit",
+    "type": "Prohibitory",
+    "meaning": "Vehicles taller than the height shown must not pass (low bridge or tunnel)."
+  },
+  "12": {
+    "name": "Weight limit",
+    "type": "Prohibitory",
+    "meaning": "Vehicles heavier than the weight shown must not pass."
+  },
+  "13": {
+    "name": "Axle weight limit",
+    "type": "Prohibitory",
+    "meaning": "Vehicles whose weight per axle is above the limit shown must not pass."
+  },
+  "14": {
+    "name": "Length limit",
+    "type": "Prohibitory",
+    "meaning": "Vehicles longer than the length shown must not enter."
+  },
+  "15": {
+    "name": "No left turn",
+    "type": "Prohibitory",
+    "meaning": "Turning left is not allowed here."
+  },
+  "16": {
+    "name": "No right turn",
+    "type": "Prohibitory",
+    "meaning": "Turning right is not allowed here."
+  },
+  "17": {
+    "name": "No overtaking",
+    "type": "Prohibitory",
+    "meaning": "Overtaking other vehicles is not allowed here."
+  },
+  "18": {
+    "name": "Maximum speed limit (90 km/h)",
+    "type": "Prohibitory",
+    "meaning": "Do not drive faster than 90 km/h."
+  },
+  "19": {
+    "name": "Maximum speed limit (110 km/h)",
+    "type": "Prohibitory",
+    "meaning": "Do not drive faster than 110 km/h."
+  },
+  "20": {
+    "name": "Horn prohibited",
+    "type": "Prohibitory",
+    "meaning": "Do not sound the horn here (quiet zone, for example near a hospital or school)."
+  },
+  "21": {
+    "name": "No parking",
+    "type": "Prohibitory",
+    "meaning": "Parking is not allowed here. You may stop only briefly."
+  },
+  "22": {
+    "name": "No stopping",
+    "type": "Prohibitory",
+    "meaning": "Do not stop your vehicle here, not even for a moment."
+  },
+  "23": {
+    "name": "Turn left",
+    "type": "Mandatory",
+    "meaning": "Vehicles must turn left ahead."
+  },
+  "24": {
+    "name": "Turn right",
+    "type": "Mandatory",
+    "meaning": "Vehicles must turn right ahead."
+  },
+  "25": {
+    "name": "Steep descent",
+    "type": "Warning",
+    "meaning": "A steep downhill slope ahead. Use a low gear and brake carefully."
+  },
+  "26": {
+    "name": "Steep ascent",
+    "type": "Warning",
+    "meaning": "A steep uphill slope ahead. Use a lower gear."
+  },
+  "27": {
+    "name": "Narrow road",
+    "type": "Warning",
+    "meaning": "The road becomes narrow ahead. Be ready to give way."
+  },
+  "28": {
+    "name": "Narrow bridge",
+    "type": "Warning",
+    "meaning": "The bridge ahead is narrow. Slow down and give way to oncoming vehicles."
+  },
+  "29": {
+    "name": "Unprotected quay",
+    "type": "Warning",
+    "meaning": "The road ends at a quay or water's edge with no barrier. Drive carefully."
+  },
+  "30": {
+    "name": "Road hump",
+    "type": "Warning",
+    "meaning": "A speed breaker ahead. Slow down."
+  },
+  "31": {
+    "name": "Dip",
+    "type": "Warning",
+    "meaning": "A dip in the road ahead. Slow down."
+  },
+  "32": {
+    "name": "Loose gravel",
+    "type": "Warning",
+    "meaning": "Loose stones on the road, so vehicles may skid. Slow down."
+  },
+  "33": {
+    "name": "Falling rocks",
+    "type": "Warning",
+    "meaning": "Rocks may fall from the slope. Drive carefully and do not stop."
+  },
+  "34": {
+    "name": "Cattle",
+    "type": "Warning",
+    "meaning": "Cattle may be on the road. Slow down and be alert."
+  },
+  "35": {
+    "name": "Crossroads",
+    "type": "Warning",
+    "meaning": "Two roads cross ahead. Slow down and watch for crossing traffic."
+  },
+  "36": {
+    "name": "Side road junction",
+    "type": "Warning",
+    "meaning": "A side road joins the main road ahead. Slow down and watch for entering traffic."
+  },
+  "37": {
+    "name": "Side road junction",
+    "type": "Warning",
+    "meaning": "A side road joins the main road ahead. Slow down and watch for entering traffic. (Two versions exist: class 36 and class 37, for the left and right side.)"
+  },
+  "38": {
+    "name": "Oblique side road junction",
+    "type": "Warning",
+    "meaning": "A side road joins at a slant ahead. Slow down and watch for entering traffic."
+  },
+  "40": {
+    "name": "T-junction",
+    "type": "Warning",
+    "meaning": "The road ends at a T-junction ahead. You must turn left or right."
+  },
+  "41": {
+    "name": "Y-junction",
+    "type": "Warning",
+    "meaning": "The road splits into two branches ahead. Slow down and choose your direction early."
+  },
+  "42": {
+    "name": "Staggered side road junction",
+    "type": "Warning",
+    "meaning": "Side roads join one after the other, not opposite each other. Slow down and watch for traffic."
+  },
+  "43": {
+    "name": "Staggered side road junction",
+    "type": "Warning",
+    "meaning": "Side roads join one after the other, not opposite each other. Slow down and watch for traffic."
+  },
+  "44": {
+    "name": "Roundabout",
+    "type": "Warning",
+    "meaning": "Roundabout ahead. Slow down and give way to traffic already in it."
+  },
+  "45": {
+    "name": "Guarded level crossing ahead",
+    "type": "Warning",
+    "meaning": "A railway crossing with a gate and a gatekeeper ahead. Slow down and stop if the gate is closed."
+  },
+  "46": {
+    "name": "Unguarded level crossing ahead",
+    "type": "Warning",
+    "meaning": "A railway crossing with no gate ahead. Slow down, look both ways and listen for trains."
+  },
+  "47": {
+    "name": "Level crossing countdown marker",
+    "type": "Warning",
+    "meaning": "Shows how far you are from a railway level crossing. Fewer bars mean you are closer."
+  },
+  "48": {
+    "name": "Level crossing countdown marker",
+    "type": "Warning",
+    "meaning": "Shows how far you are from a railway level crossing. Fewer bars mean you are closer."
+  }
+}
